@@ -6,12 +6,22 @@ This repository contains four practical data analytics projects demonstrating my
 
 ## Projects
 
-Level	Project	Description
-Level 1 – Task 1	Retail Sales EDA	Retail sales trends and customer behaviour
-Level 1 – Task 2	Customer Segmentation	K-Means customer clustering
-Level 1 – Task 3	Titanic Data Cleaning	Data cleaning and preprocessing
-Level 2 – Task 1	House Price Prediction	Linear Regression
-Level 2 – Task 2	Wine Quality Prediction	Machine learning classification
+## OIBSIP Data Analytics Internship Projects
+
+This repository contains five practical projects completed as part of the OASIS INFOBYTE Internship Program (OIBSIP).
+
+### Completed Projects
+
+| Level | Task | Project |
+|---|---|---|
+| Level 1 | Task 1 | Retail Sales Exploratory Data Analysis |
+| Level 1 | Task 2 | Customer Segmentation Using K-Means |
+| Level 1 | Task 3 | Titanic Data Cleaning and Preprocessing |
+| Level 2 | Task 1 | House Price Prediction Using Linear Regression |
+| Level 2 | Task 2 | Wine Quality Prediction Using Machine Learning |
+
+
+All five projects contain their respective datasets, notebooks, documentation, and analysis outputs.
 
 ## Technologies
 
@@ -32,12 +42,14 @@ OIBSIP/
 ├── DataAnalytics-L2-HousePricePrediction/
 └── DataAnalytics-L2-WineQualityPrediction/
 ```
+**GitHub Repository:** https://github.com/jubal001/OIBSIP
 
 ## Author
 
 **Sambo Jubal KpeiNom**
 
-Data Analytics Intern  
+**Organisation:** OASIS INFOBYTE
+**Internship Track:** Data Analytics  
 Oasis Infobyte Internship Programme
 
 ## Purpose
