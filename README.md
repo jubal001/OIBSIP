@@ -6,12 +6,12 @@ This repository contains four practical data analytics projects demonstrating my
 
 ## Projects
 
-| Level | Project | Description |
-|---|---|---|
-| Level 1 | Exploratory Data Analysis on Retail Sales Data | Analysing sales trends, customer behaviour and product performance. |
-| Level 1 | Data Cleaning | Cleaning and preprocessing the Titanic dataset. |
-| Level 2 | House Price Prediction | Predicting house prices using Linear Regression. |
-| Level 2 | Wine Quality Prediction | Predicting wine quality using machine learning algorithms. |
+Level	Project	Description
+Level 1 – Task 1	Retail Sales EDA	Retail sales trends and customer behaviour
+Level 1 – Task 2	Customer Segmentation	K-Means customer clustering
+Level 1 – Task 3	Titanic Data Cleaning	Data cleaning and preprocessing
+Level 2 – Task 1	House Price Prediction	Linear Regression
+Level 2 – Task 2	Wine Quality Prediction	Machine learning classification
 
 ## Technologies
 
